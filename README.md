@@ -22,6 +22,17 @@ Spencer Fahlman's email signature, the Overprint concept in nine versions. Every
 
 `signature-plain.txt` is the plain-text fallback.
 
+## email-signature/team
+
+Signatures for the team. The wordmark versions are live type with no images, so they need no hosting.
+
+| Person | Wordmark | Overprint |
+|---|---|---|
+| Spencer Fahlman, Creative Director | `team/wordmark-spencer.html` | `signature-01-riso.html` |
+| Coltrin Crist, Design Director | `team/wordmark-coltrin.html` | `team/overprint-coltrin.html` |
+
+`team/signature-plain.txt` holds both plain-text fallbacks.
+
 To install: open a signature's HTML file in a browser, select everything, copy, and paste into your mail app's signature settings.
 
 Images load from jsDelivr: `https://cdn.jsdelivr.net/gh/CreativeSoldSeparately/CSS-INTERNAL@main/email-signature/<file>`
